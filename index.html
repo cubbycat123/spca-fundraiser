@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="en-CA">
+<head>
+  <meta charset="utf-8">
+  <!-- Security: the page may only run its own scripts and load its own files.
+       Nothing is loaded from other sites. Keep this in step with _headers. -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Help TDSS raise $1,000 for the Ontario SPCA</title>
+  <meta name="description" content="Students at Tommy Douglas Secondary School in Vaughan are raising $1,000 for the Ontario SPCA and Humane Society. Meet the students behind the fundraiser and find out how to donate.">
+  <meta property="og:title" content="Help TDSS raise $1,000 for the Ontario SPCA">
+  <meta property="og:description" content="A student fundraiser at Tommy Douglas Secondary School, Vaughan. Gifts go straight to the Ontario SPCA and Humane Society.">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#0b2a55">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230b2a55'/%3E%3Ctext x='16' y='23' font-family='Arial' font-weight='700' font-size='18' text-anchor='middle' fill='%23fff'%3E$%3C/text%3E%3C/svg%3E">
+
+  <!-- The headline font loads first, so the poster settles quickly. -->
+  <link rel="preload" href="fonts/bricolage-grotesque-300-800-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="fonts/fonts.css">
+  <link rel="stylesheet" href="styles.css">
+
+  <!-- Settings first, so the page script can read them. -->
+  <script src="campaign.js" defer></script>
+  <script src="supporters.js" defer></script>
+  <script src="main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="masthead">
+    <div class="masthead__bar shell">
+      <a class="brandmark" href="#top" aria-label="TDSS for the Ontario SPCA, back to top">
+        <span class="brandmark__school">TDSS</span>
+        <span class="brandmark__rule" aria-hidden="true"></span>
+        <span class="brandmark__for">for the Ontario&nbsp;SPCA</span>
+      </a>
+      <nav class="masthead__nav" aria-label="On this page">
+        <a href="#about">About Us</a>
+        <a class="masthead__donate" href="#donate">Donate</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- ===================================================================
+         1. The poster. Who is asking, who benefits, what we hope to raise.
+         =================================================================== -->
+    <section class="poster" id="top" aria-labelledby="poster-title">
+      <div class="poster__type">
+        <p class="poster__kicker">
+          <span>Student fundraiser</span>
+          <span>Vaughan, Ontario</span>
+          <span>December 2026</span>
+        </p>
+
+        <h1 class="poster__title" id="poster-title">
+          Help <span class="nowrap">TDSS raise</span>
+          <span class="poster__goal">$1,000</span>
+          for the Ontario SPCA.
+        </h1>
+
+        <p class="poster__lede">
+          We’re students at <strong>Tommy Douglas Secondary School</strong>, raising
+          money for the <strong>Ontario SPCA and Humane Society</strong>. Shelter animals
+          need food and care while they wait for homes. Every gift helps cover it.
+        </p>
+
+        <div class="poster__actions">
+          <a class="btn btn--primary" href="#donate">Donate <span class="btn__arrow" aria-hidden="true">→</span></a>
+        </div>
+      </div>
+
+      <figure class="poster__print">
+        <div class="cyanotype">
+          <!-- Illustrative photo by Céline Druguet (Unsplash licence), saved in
+               assets/photo/. To use your own: put the file in assets/photo/,
+               change src to it, delete the srcset and sizes lines, set
+               width/height to the photo's size, fix the alt text, and change or
+               remove the two credit lines (here and in the footer). The crop
+               lives in styles.css under .cyanotype__img. -->
+          <img class="cyanotype__img"
+               src="assets/photo/dog-1400.jpg"
+               srcset="assets/photo/dog-800.jpg 800w,
+                       assets/photo/dog-1400.jpg 1400w"
+               sizes="(min-width: 900px) 46vw, 100vw"
+               width="1400" height="933"
+               fetchpriority="high"
+               alt="A black-and-white dog looking up at the camera, mouth open, printed in blue.">
+          <span class="cyanotype__grain" aria-hidden="true"></span>
+          <span class="cyanotype__credit">Illustrative photo · Céline Druguet / Unsplash</span>
+        </div>
+
+        <figcaption class="plate">
+          <span class="plate__label">Our goal</span>
+          <span class="plate__amount" data-goal>$1,000</span>
+          <span class="plate__for">for animals in the care of the Ontario SPCA and Humane Society</span>
+
+          <!-- Shown only when campaign.js has a confirmed total. -->
+          <span class="plate__raised" data-raised hidden>
+            <span class="plate__raised-line">
+              <span>Raised so far</span>
+              <b data-raised-amount></b>
+            </span>
+            <span class="plate__meter" aria-hidden="true"><span data-raised-bar></span></span>
+            <span class="plate__raised-date" data-raised-date></span>
+          </span>
+        </figcaption>
+      </figure>
+    </section>
+
+    <section class="note-band" id="about" aria-labelledby="about-title">
+      <div class="shell content-section">
+        <h2 class="note__title" id="about-title">About Us</h2>
+        <div class="note__body">
+          <p>We’re students in the leadership class at Tommy Douglas Secondary School in Vaughan. Our goal is to raise <span data-goal>$1,000</span> for the Ontario SPCA and Humane Society to help provide food and care for shelter animals.</p>
+          <p>For our fundraiser, we planned a December 14 school pop-up with strawberry cups, cookies and hot chocolate.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="ask" id="donate" aria-labelledby="donate-title">
+      <div class="shell content-section">
+        <h2 class="note__title" id="donate-title">Donate</h2>
+        <p>Individuals and businesses can give any amount. Your donation goes directly to the Ontario SPCA and Humane Society through our school’s Humane Hero fundraising page.</p>
+        <p data-when="url" hidden>
+          <a class="btn btn--primary" data-donate href="#donate">Donate on the Ontario SPCA site <span class="btn__arrow" aria-hidden="true">↗</span></a>
+        </p>
+        <p data-when="no-url">To get our team’s donation link, ask the student who shared this site with you.</p>
+        <p>Businesses that would like a public thank-you can let the student who shared this site know.</p>
+      </div>
+    </section>
+
+    <section class="shell content-section" id="thanks" aria-labelledby="thanks-title" hidden>
+      <h2 class="note__title" id="thanks-title">Thank you to our supporters</h2>
+      <ul class="supporters" data-supporters></ul>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="footer__inner shell">
+      <p class="footer__mark">TDSS <span>for the Ontario SPCA</span></p>
+      <div class="footer__text">
+        <p>A student fundraiser at Tommy Douglas Secondary School, Vaughan, Ontario.</p>
+        <p>This page was made by students. It isn’t an official Ontario SPCA website; gifts are made on the Ontario SPCA and Humane Society’s own fundraising site.</p>
+        <p class="footer__credit">Illustrative photo by Céline Druguet on Unsplash.</p>
+      </div>
+      <a class="footer__top link-quiet link-quiet--light" href="#top">Back to top</a>
+    </div>
+  </footer>
+</body>
+</html>
