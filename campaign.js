@@ -8,7 +8,7 @@
 
 window.CAMPAIGN = {
   /* Paste the school’s exact Humane Hero team URL from the Ontario SPCA site. */
-  donateUrl: "",
+  donateUrl: "https://secure.ontariospca.ca/site/TR/DIY/General?pg=team&fr_id=2910&team_id=25191&cap_id=personal",
 
   /* Our goal, in dollars. */
   goal: 1000,
